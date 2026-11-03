@@ -9,8 +9,6 @@ excerpt: Conheça as novas exigências para o Serviço de Atendimento ao Consumi
 ---
 # Novas regras para o atendimento ao consumidor: Sua empresa está preparada para o Decreto nº 13.135/2026?
 
-**GESTÃO DA QUALIDADE | LEGISLAÇÃO | ATENDIMENTO AO CONSUMIDOR**
-
 O atendimento ao consumidor passa a contar com novas exigências no Brasil. O Decreto nº 13.135/2026 estabelece diretrizes para o Serviço de Atendimento ao Consumidor (SAC), trazendo mudanças importantes relacionadas à acessibilidade, ao atendimento humano, aos prazos de resposta, ao cancelamento de serviços e à eficiência dos canais de comunicação. Entenda o que muda e como estruturar sua empresa para atender às novas exigências.
 
 O relacionamento com o consumidor é um dos elementos fundamentais para a qualidade e a sustentabilidade de qualquer negócio. Mais do que disponibilizar canais para receber reclamações e solicitações, as organizações precisam garantir que as demandas sejam tratadas de maneira eficiente, transparente e alinhada aos direitos dos clientes.
