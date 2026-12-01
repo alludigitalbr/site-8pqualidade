@@ -29,7 +29,21 @@ layout: default
     <div class="post-cover"><img src="{{ page.image | relative_url }}" alt="{{ page.title }}" loading="lazy"></div>
     {% endif %}
     <div class="post-body">
-      {{ content }}
+      {{ content | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' }}
     </div>
   </div>
 </article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | truncate: 110 | jsonify }},
+  "datePublished": "{{ page.date | date_to_xmlschema }}",
+  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  "inLanguage": "pt-BR",
+  "mainEntityOfPage": "{{ page.url | absolute_url }}",
+  {% if page.image %}"image": "{{ page.image | absolute_url }}",{% endif %}
+  "author": { "@id": "{{ '/#organization' | absolute_url }}" },
+  "publisher": { "@id": "{{ '/#organization' | absolute_url }}" }
+}
+</script>

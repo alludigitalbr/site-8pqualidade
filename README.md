@@ -1,54 +1,79 @@
 # Site 8P Gestão & Negócios
 
-Site institucional + landing page de conversão, 100% estático (HTML/CSS/JS puro). Pode ser hospedado em qualquer serviço: Hostinger, Vercel, Netlify, Cloudflare Pages, GitHub Pages etc.
+Site em **Jekyll** (compilado automaticamente pelo GitHub Pages) hospedado em `https://8pqualidade.com.br`.
+Home focada em **Assistência Técnica e Pós-Vendas**; demais conteúdos em páginas próprias; blog com editor
+(Decap CMS + DecapBridge) e versão em inglês em `/en/`.
 
 ## Estrutura
 
 ```
-site/
-├── index.html        → Site institucional (7 seções)
-├── landing.html      → Landing page para Meta Ads / Google Ads (noindex)
-├── robots.txt        → Bloqueia indexação da landing
-├── sitemap.xml       → Sitemap (ajustar domínio se necessário)
-└── assets/
-    ├── css/style.css
-    ├── js/main.js
-    └── img/          → logo, foto do Marcelo e logos dos clientes
+index.html                  Home (assistência técnica)          → /
+sobre/ solucoes/ cases/ contato/                                 → páginas institucionais
+segmentos/ (+4 páginas)     Som automotivo, áudio profissional, eletrônicos, instrumentos
+marcelo-alberico/           Página do diretor (SEO de pessoa)
+noticias/  _posts/  _guias/ Blog, artigos e guias para download (editados pelo CMS em /admin/)
+en/                         Versão em inglês de todas as páginas acima (blog continua em PT)
+landing.html                Landing de anúncios (noindex, HTML puro, não passa pelo Jekyll)
+_layouts/ _includes/        Layouts, menu, rodapé, formulário, ícones, player de vídeo
+_data/ui.yml                Menu e textos do rodapé (PT e EN)
+_data/form.yml              Textos do formulário (PT e EN)
+_data/clients.yml           Logos dos clientes
+assets/css/                 style.css (base), noticias.css (blog), pages.css (novas páginas)
+_legacy/index-v1.html       Home antiga (referência para rollback; não é publicada)
 ```
 
-## Antes de publicar — checklist
+## Como editar
 
-1. **Formulário de leads**: ✅ já configurado — ao enviar, abre o WhatsApp (+55 11 99473-3883)
-   em nova aba com os dados preenchidos, pronto para o lead só apertar "enviar". Sem backend,
-   sem e-mail, sem serviço externo. Lógica em `assets/js/main.js`.
+- **Menu/rodapé:** `_data/ui.yml` (cada idioma tem a sua lista).
+- **Texto de uma página:** editar o `index.html` da pasta correspondente (PT) e o espelho em `en/`.
+- **Segmentos:** cada página tem os textos no cabeçalho (front matter) do arquivo; o layout é `_layouts/segmento.html`.
+- **Vídeo da home:** `_includes/yt-lite.html` (ID do YouTube na chamada dentro de `index.html` e `en/index.html`).
+  O YouTube só é carregado quando a pessoa clica no player.
+- **Notícias e guias:** pelo editor em `/admin/` (login pela DecapBridge).
 
-2. **Google Analytics (GA4)**: descomente o bloco no `<head>` de `index.html` e troque `G-XXXXXXXXXX` pelo ID real.
+## SEO e idioma
 
-3. **Google Ads**: na `landing.html`, descomente o bloco Google Tag e troque `AW-XXXXXXXXXX`.
+- `<head>` central em `_includes/head-meta.html`: título, descrição, canonical, hreflang (PT/EN), Open Graph e dados
+  estruturados da organização (`Organization`, `WebSite`). Páginas específicas trazem `Service`, `VideoObject`,
+  `ProfilePage/Person`, `BlogPosting`.
+- Cada página define `seo_title`, `description`, `lang` e `alt_url` (versão no outro idioma) no front matter.
+- `sitemap.xml` e `feed.xml` são gerados automaticamente (plugins `jekyll-sitemap` e `jekyll-feed`).
+- Ícones do navegador/Google: `favicon.ico` e `assets/img/icon-*.png` (monograma em fundo preto).
 
-4. **Meta Pixel**: descomente o bloco nos dois arquivos e troque `XXXXXXXXXXXXXXX` pelo ID do Pixel.
-   Os eventos de conversão (`fbq('track','Lead')` / `gtag('event','generate_lead')`) já estão indicados em
-   `assets/js/main.js` — basta descomentá-los junto.
+## Rollback (voltar para a home institucional anterior)
 
-5. **YouTube**: o card do YouTube em "Nossos Canais" está com link `#` — adicionar a URL do canal quando existir.
+A reestruturação foi entregue em **um único merge** na `main`, e a versão anterior está marcada com a tag
+`v1-site-institucional`. Os posts publicados pelo editor (commits do Tauã) **não são afetados** pelo rollback.
 
-6. **Domínio**: ajustar `canonical` (index.html), `robots.txt` e `sitemap.xml` se o domínio final não for `8pgestao.com.br`.
-
-7. **SSL**: qualquer host moderno (Vercel/Netlify/Hostinger) emite certificado automático — só ativar.
-
-## Dados já configurados
-
-- WhatsApp: +55 11 99473-3883 (botão flutuante + CTAs + fallback do formulário)
-- Instagram: @8pqualidade
-
-## Teste A/B da landing
-
-A headline variação B está comentada no HTML da `landing.html`:
-"Sua indústria certificada em ISO 9001 e IATF 16949 — sem aumentar a estrutura".
-Para o teste, duplique `landing.html` como `landing-b.html` e troque a headline/CTA.
-
-## Rodar localmente
+Desfazer só a reestruturação (recomendado):
 
 ```
-npx http-server "D:\AlluDigital\8P Gestao e Consultoria\site" -p 8087
+git fetch --tags
+git revert -m 1 <SHA-do-merge>    # o SHA está na tag v2-nova-home: git rev-parse v2-nova-home
+git push
 ```
+
+Voltar o site inteiro ao estado antigo (descarta tudo que veio depois, inclusive novos posts):
+
+```
+git checkout main
+git reset --hard v1-site-institucional
+git push --force-with-lease
+```
+
+Depois do push, o GitHub Pages republica em 1–2 minutos.
+
+## Analytics e anúncios
+
+GTM (`GTM-PCXPNQ3J`), GA4 (`G-EH4SXFGJJ1`) e Google Ads (`AW-18413909620`) estão em `_includes/head-meta.html`
+(páginas do Jekyll) e em `landing.html`. Atenção: GA4 e Ads carregam por `gtag.js` **e** o container do GTM pode
+ter as mesmas tags — evitar configurar a mesma tag nos dois lugares (contagem em dobro).
+
+## Formulário de leads
+
+Envia direto para o WhatsApp da 8P (+55 11 99473-3883) com os dados preenchidos (`assets/js/main.js`).
+Nas páginas em inglês a mensagem sai em inglês.
+
+## Créditos
+
+Ícones lineares: conjunto Feather (licença MIT).

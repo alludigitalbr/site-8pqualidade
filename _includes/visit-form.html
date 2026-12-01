@@ -1,0 +1,52 @@
+{%- comment -%}Formulario que envia direto ao WhatsApp da 8P (logica em assets/js/main.js). Parametro opcional: preselect.{%- endcomment -%}
+{% assign L = page.lang | default: 'pt' %}
+{% assign f = site.data.form[L] %}
+<div class="form-card reveal">
+  <div class="form-success" role="status">{{ f.success }}</div>
+  <div class="form-error" role="alert">{{ f.error }}</div>
+  <form id="visitForm" data-lang="{{ L }}">
+    <div class="form-row">
+      <div class="field">
+        <label for="f-nome">{{ f.name }}</label>
+        <input id="f-nome" name="nome" type="text" required autocomplete="name" placeholder="{{ f.name_ph }}">
+      </div>
+      <div class="field">
+        <label for="f-empresa">{{ f.company }}</label>
+        <input id="f-empresa" name="empresa" type="text" required autocomplete="organization" placeholder="{{ f.company_ph }}">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-cargo">{{ f.role }}</label>
+        <input id="f-cargo" name="cargo" type="text" autocomplete="organization-title" placeholder="{{ f.role_ph }}">
+      </div>
+      <div class="field">
+        <label for="f-telefone">{{ f.phone }}</label>
+        <input id="f-telefone" name="telefone" type="tel" inputmode="numeric" required autocomplete="tel" placeholder="(11) 99999-9999" maxlength="15">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-email">{{ f.email }}</label>
+        <input id="f-email" name="email" type="email" required autocomplete="email" placeholder="{{ f.email_ph }}">
+      </div>
+      <div class="field">
+        <label for="f-segmento">{{ f.segment }}</label>
+        <input id="f-segmento" name="segmento" type="text" placeholder="{{ f.segment_ph }}">
+      </div>
+    </div>
+    <div class="field">
+      <label for="f-necessidade">{{ f.need }}</label>
+      <select id="f-necessidade" name="necessidade" required>
+        <option value="" disabled {% unless include.preselect %}selected{% endunless %}>{{ f.need_ph }}</option>
+        {% for o in f.options %}<option{% if include.preselect == 'at' and forloop.first %} selected{% endif %}>{{ o }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-mensagem">{{ f.message }}</label>
+      <textarea id="f-mensagem" name="mensagem" placeholder="{{ f.message_ph }}"></textarea>
+    </div>
+    <button class="btn btn-primary btn-block" type="submit">{{ f.send }}</button>
+    <p class="form-note">{{ f.note }}</p>
+  </form>
+</div>

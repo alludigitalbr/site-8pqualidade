@@ -1,5 +1,5 @@
 title: 8P Gestão & Negócios
-description: Notícias, guias e materiais sobre gestão da qualidade, ISO 9001, IATF 16949 e melhoria contínua.
+description: Consultoria em gestão de assistência técnica, pós-vendas, certificações ISO 9001 e IATF 16949 e melhoria de processos para a indústria.
 url: "https://8pqualidade.com.br"
 baseurl: ""
 
@@ -16,10 +16,13 @@ defaults:
       type: posts
     values:
       layout: post
+      og_type: article
+      menu_id: noticias
   - scope:
       type: guias
     values:
       layout: guia
+      menu_id: noticias
 
 exclude:
   - README.md
@@ -29,3 +32,4 @@ exclude:
 
 plugins:
   - jekyll-feed
+  - jekyll-sitemap

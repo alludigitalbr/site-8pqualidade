@@ -1,0 +1,6 @@
+{%- assign lim = include.limit | default: 99 -%}
+<div class="clients-grid">
+  {%- for c in site.data.clients limit: lim %}
+  <div class="client-logo reveal"><img src="{{ '/assets/img/clientes/' | append: c.file | relative_url }}" alt="{{ c.alt }}" loading="lazy"></div>
+  {%- endfor %}
+</div>
