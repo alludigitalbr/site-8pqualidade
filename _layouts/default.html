@@ -1,5 +1,6 @@
+{%- assign L = page.lang | default: 'pt' -%}
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="{{ site.data.ui[L].hreflang }}">
 <head>
 {% include head-meta.html %}
 </head>

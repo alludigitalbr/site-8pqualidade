@@ -1,0 +1,68 @@
+pt:
+  success: Abrimos o WhatsApp com sua solicitação preenchida — é só enviar a mensagem por lá.
+  error: Seu navegador bloqueou a abertura do WhatsApp. Tente novamente ou use o botão de WhatsApp flutuante.
+  name: Nome*
+  name_ph: Seu nome completo
+  company: Empresa*
+  company_ph: Nome da empresa
+  role: Cargo
+  role_ph: Seu cargo
+  phone: Telefone / WhatsApp*
+  email: E-mail*
+  email_ph: voce@empresa.com.br
+  segment: Segmento
+  segment_ph: "Ex.: som automotivo, eletrônicos..."
+  need: Principal necessidade*
+  need_ph: Selecione...
+  options:
+    - Assistência Técnica / Pós-Venda
+    - Certificação (ISO 9001, IATF 16949, etc.)
+    - Treinamento
+    - Gestão Operacional e Industrial
+    - Outro
+  message: Mensagem
+  message_ph: Conte um pouco sobre o seu desafio...
+  send: Enviar solicitação
+  note: Ao enviar, você concorda em ser contatado pela equipe da 8P.
+  steps_title_1: Preencha o formulário
+  steps_text_1: Informe os dados da sua empresa e a principal necessidade.
+  steps_title_2: Responda às perguntas
+  steps_text_2: Quanto mais detalhes, melhor será o diagnóstico inicial.
+  steps_title_3: Envie as respostas
+  steps_text_3: Seus dados são tratados com confidencialidade.
+  steps_title_4: Aguarde nosso contato
+  steps_text_4: Nossa equipe retornará para agendar a visita.
+en:
+  success: We opened WhatsApp with your request filled in — just send the message there.
+  error: Your browser blocked WhatsApp from opening. Please try again or use the floating WhatsApp button.
+  name: Name*
+  name_ph: Your full name
+  company: Company*
+  company_ph: Company name
+  role: Job title
+  role_ph: Your job title
+  phone: Phone / WhatsApp*
+  email: E-mail*
+  email_ph: you@company.com
+  segment: Segment
+  segment_ph: "E.g. automotive audio, electronics..."
+  need: Main need*
+  need_ph: Select...
+  options:
+    - After-sales / Technical service
+    - Certification (ISO 9001, IATF 16949, etc.)
+    - Training
+    - Operations and industrial management
+    - Other
+  message: Message
+  message_ph: Tell us a little about your challenge...
+  send: Send request
+  note: By submitting, you agree to be contacted by the 8P team.
+  steps_title_1: Fill in the form
+  steps_text_1: Share your company details and your main need.
+  steps_title_2: Answer the questions
+  steps_text_2: The more detail, the better the initial diagnosis.
+  steps_title_3: Send your answers
+  steps_text_3: Your data is handled confidentially.
+  steps_title_4: Wait for our contact
+  steps_text_4: Our team will get back to you to schedule the visit.

@@ -1,18 +1,26 @@
+{% assign L = page.lang | default: 'pt' %}
+{% assign ui = site.data.ui[L] %}
+{% assign alt = page.alt_url | default: ui.alt_home %}
 <header class="header" id="topo">
   <div class="container">
-    <a href="/" class="brand" aria-label="8P Gestão e Negócios — início">
-      <img src="{{ '/assets/img/logo-8p.png' | relative_url }}" alt="Logo 8P Gestão & Negócios">
+    <a href="{{ ui.home_url }}" class="brand" aria-label="8P Gestão e Negócios">
+      <img src="{{ '/assets/img/logo-8p.png' | relative_url }}" alt="Logo 8P Gestão & Negócios" width="913" height="750">
     </a>
-    <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="nav" aria-label="Menu principal">
-      <a href="/#sobre">Sobre a 8P</a>
-      <a href="/#solucoes">Nossas Soluções</a>
-      <a href="/#time">Time de Profissionais</a>
-      <a href="/#clientes">Cases de Sucesso</a>
-      <a href="/#cases">Resultados</a>
-      <a href="/noticias/" {% if page.url contains '/noticias/' %}class="active"{% endif %}>Notícias</a>
-      <a href="/#visita">Solicite uma Visita</a>
-      <a href="/#canais">Nossos Canais</a>
+    <button class="nav-toggle" aria-label="{{ ui.open_menu }}" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="{{ ui.menu_label }}">
+      {% for item in ui.menu %}
+        {% if item.children %}
+        <div class="nav-dd">
+          <a href="{{ item.url }}" {% if page.menu_id == item.id %}class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
+          <div class="nav-sub">
+            {% for c in item.children %}<a href="{{ c.url }}">{{ c.label }}</a>{% endfor %}
+          </div>
+        </div>
+        {% else %}
+        <a href="{{ item.url }}" {% if page.menu_id == item.id %}class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% endif %}
+      {% endfor %}
+      <a class="nav-lang" href="{{ alt }}" hreflang="{{ ui.alt_lang }}" lang="{{ ui.alt_lang }}" title="{{ ui.lang_switch.title }}">{{ ui.lang_switch.label }}</a>
     </nav>
   </div>
 </header>

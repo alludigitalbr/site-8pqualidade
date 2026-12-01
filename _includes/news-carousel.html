@@ -1,0 +1,34 @@
+{%- assign L = page.lang | default: 'pt' -%}
+{%- assign n = site.data.ui[L].news -%}
+{%- assign home_posts = site.posts | limit: 6 -%}
+{% if home_posts.size > 0 %}
+<section class="section section-alt news-home" id="noticias-home">
+  <div class="container">
+    <div class="news-home-head">
+      <div>
+        <span class="eyebrow">{{ n.eyebrow }}</span>
+        <h2 class="section-title">{{ n.title_a }} <span class="thin">{{ n.title_b }}</span></h2>
+        {% if n.note != "" %}<p class="news-lang-note">{{ n.note }}</p>{% endif %}
+      </div>
+      <div class="news-home-controls">
+        <button type="button" class="news-arrow" id="newsPrev" aria-label="{{ n.prev }}">←</button>
+        <button type="button" class="news-arrow" id="newsNext" aria-label="{{ n.next }}">→</button>
+      </div>
+    </div>
+    <div class="news-carousel" id="newsCarousel">
+      {% for post in home_posts %}
+      <a class="news-card news-slide" href="{{ post.url }}">
+        {% if post.image %}<div class="news-card-img"><img src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy"></div>{% endif %}
+        <span class="news-card-cat">{{ post.category }}</span>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.excerpt | default: post.content | strip_html | truncate: 120 }}</p>
+        <span class="news-card-link">{{ n.read }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    <div style="text-align:center; margin-top:34px;">
+      <a class="btn btn-outline" href="/noticias/">{{ n.more }}</a>
+    </div>
+  </div>
+</section>
+{% endif %}

@@ -1,3 +1,5 @@
+{% assign L = page.lang | default: 'pt' %}
+{% assign ui = site.data.ui[L] %}
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -16,22 +18,91 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('config', 'AW-18413909620');
 </script>
 
+{% if page.seo_title %}{% assign page_title = page.seo_title %}{% else %}{% assign tl = page.title | size %}{% if tl > 48 %}{% capture page_title %}{{ page.title | truncate: 62 }} | 8P{% endcapture %}{% else %}{% capture page_title %}{{ page.title }} | 8P Gestão & Negócios{% endcapture %}{% endif %}{% endif %}
+{% assign page_desc = page.description | default: page.excerpt | default: site.description %}
+{% assign og_img = page.image | default: page.og_image | default: '/assets/img/og-8p.jpg' %}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{ page.title }} — 8P Gestão &amp; Negócios</title>
-<meta name="description" content="{{ page.excerpt | default: page.description | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+<title>{{ page_title | strip_html | escape_once }}</title>
+<meta name="description" content="{{ page_desc | strip_html | strip_newlines | truncate: 160 | escape_once }}">
+<meta name="theme-color" content="#000000">
+{% if page.noindex %}<meta name="robots" content="noindex, follow">{% endif %}
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-<link rel="icon" type="image/png" href="{{ '/assets/img/logo-8p.png' | relative_url }}">
+{% if page.alt_url %}
+<link rel="alternate" hreflang="{{ ui.hreflang }}" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="{{ site.data.ui[ui.alt_lang].hreflang }}" href="{{ page.alt_url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{% if L == 'pt' %}{{ page.url | absolute_url }}{% else %}{{ page.alt_url | absolute_url }}{% endif %}">
+{% endif %}
 
-<meta property="og:type" content="article">
-<meta property="og:title" content="{{ page.title }} — 8P Gestão & Negócios">
-<meta property="og:description" content="{{ page.excerpt | default: page.description | strip_html | strip_newlines | truncate: 160 }}">
-<meta property="og:image" content="{{ page.image | default: '/assets/img/logo-8p.png' | absolute_url }}">
-<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/img/icon-192.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="512x512" href="{{ '/assets/img/icon-512.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+
+<meta property="og:site_name" content="8P Gestão & Negócios">
+<meta property="og:type" content="{{ page.og_type | default: 'website' }}">
+<meta property="og:title" content="{{ page_title | strip_html | escape_once }}">
+<meta property="og:description" content="{{ page_desc | strip_html | strip_newlines | truncate: 160 | escape_once }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ og_img | absolute_url }}">
+<meta property="og:locale" content="{{ ui.og_locale }}">
+<meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/noticias.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/pages.css' | relative_url }}">
 <link rel="alternate" type="application/rss+xml" title="8P Gestão & Negócios — Notícias" href="{{ '/feed.xml' | absolute_url }}">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Organization", "ProfessionalService"],
+  "@id": "{{ '/#organization' | absolute_url }}",
+  "name": "8P Gestão & Negócios",
+  "legalName": "8P Gestão & Negócios Ltda.",
+  "alternateName": ["8P Qualidade", "8P Gestão e Negócios"],
+  "url": "{{ '/' | absolute_url }}",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "{{ '/assets/img/logo-8p-square.png' | absolute_url }}",
+    "width": 512,
+    "height": 512
+  },
+  "image": "{{ '/assets/img/og-8p.jpg' | absolute_url }}",
+  "description": "Consultoria em gestão de assistência técnica, pós-vendas, rede autorizada, RMA e garantia, além de certificações ISO 9001, IATF 16949, ISO 14001 e VDA 6.3 e melhoria de processos para a indústria.",
+  "foundingDate": "2019-08-26",
+  "email": "contato@8pqualidade.com.br",
+  "telephone": "+55-11-99473-3883",
+  "areaServed": ["Brasil", "Paraguai", "Argentina", "Japão", "China", "EUA"],
+  "knowsAbout": ["Assistência técnica", "Pós-vendas", "Gestão de RMA e garantia", "Rede autorizada", "ISO 9001", "IATF 16949", "ISO 14001", "VDA 6.3", "Lean Manufacturing"],
+  "contactPoint": [{
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+55-11-99473-3883",
+    "email": "contato@8pqualidade.com.br",
+    "availableLanguage": ["Portuguese"]
+  }],
+  "sameAs": [
+    "https://www.instagram.com/8pqualidade",
+    "https://www.linkedin.com/company/8p-gestao-negcios",
+    "https://www.youtube.com/@8pqualidade"
+  ]
+}
+</script>
+{% if page.url == '/' or page.url == '/en/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "{{ '/#website' | absolute_url }}",
+  "url": "{{ '/' | absolute_url }}",
+  "name": "8P Gestão & Negócios",
+  "alternateName": ["8P Qualidade", "8P Gestão e Negócios"],
+  "inLanguage": ["pt-BR", "en"],
+  "publisher": { "@id": "{{ '/#organization' | absolute_url }}" }
+}
+</script>
+{% endif %}

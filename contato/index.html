@@ -1,0 +1,52 @@
+---
+layout: default
+lang: pt
+menu_id: contato
+permalink: /contato/
+alt_url: /en/contact/
+seo_title: "Solicite uma Visita e Fale com a 8P | 8P Gestão & Negócios"
+description: "Solicite uma visita da 8P Gestão & Negócios para um diagnóstico da sua operação. Fale por WhatsApp (11) 99473-3883, e-mail ou formulário."
+---
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="/">Home</a> <span>/</span> <span>Solicite uma Visita</span></nav>
+    <h1>Solicite uma <em>Visita</em></h1>
+    <p class="lead">Preencha o formulário e nossa equipe entrará em contato para agendar um diagnóstico na sua empresa.</p>
+  </div>
+</section>
+
+<section class="section" id="visita">
+  <div class="container">
+    <div class="visit-grid">
+      <div class="reveal">
+        <div class="steps" style="margin-top:0;">
+          <div class="step"><span class="n"></span><div><h2 style="font-size:1rem; color:#fff; margin:0 0 4px; text-transform:uppercase; letter-spacing:.03em;">Preencha o formulário</h2><p>Informe os dados da sua empresa e a principal necessidade.</p></div></div>
+          <div class="step"><span class="n"></span><div><h2 style="font-size:1rem; color:#fff; margin:0 0 4px; text-transform:uppercase; letter-spacing:.03em;">Responda às perguntas</h2><p>Quanto mais detalhes, melhor será o diagnóstico inicial.</p></div></div>
+          <div class="step"><span class="n"></span><div><h2 style="font-size:1rem; color:#fff; margin:0 0 4px; text-transform:uppercase; letter-spacing:.03em;">Envie as respostas</h2><p>Seus dados são tratados com confidencialidade.</p></div></div>
+          <div class="step"><span class="n"></span><div><h2 style="font-size:1rem; color:#fff; margin:0 0 4px; text-transform:uppercase; letter-spacing:.03em;">Aguarde nosso contato</h2><p>Nossa equipe retornará para agendar a visita.</p></div></div>
+        </div>
+      </div>
+      {% include visit-form.html %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="canais">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Conecte-se</span>
+      <h2 class="section-title">Nossos <span class="thin">Canais</span></h2>
+    </div>
+    {% include channels.html %}
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Solicite uma Visita — 8P Gestão & Negócios",
+  "url": "{{ page.url | absolute_url }}",
+  "about": { "@id": "{{ '/#organization' | absolute_url }}" }
+}
+</script>

@@ -123,15 +123,15 @@
       error.classList.remove('show');
 
       const data = new FormData(form);
-      let msg = 'Olá! Gostaria de solicitar uma visita da 8P.%0A';
-      msg += '*Nome:* ' + encodeURIComponent(data.get('nome') || '') + '%0A';
-      msg += '*Empresa:* ' + encodeURIComponent(data.get('empresa') || '') + '%0A';
-      msg += '*Cargo:* ' + encodeURIComponent(data.get('cargo') || '') + '%0A';
-      msg += '*Telefone:* ' + encodeURIComponent(data.get('telefone') || '') + '%0A';
-      msg += '*E-mail:* ' + encodeURIComponent(data.get('email') || '') + '%0A';
-      msg += '*Segmento:* ' + encodeURIComponent(data.get('segmento') || '') + '%0A';
-      msg += '*Necessidade:* ' + encodeURIComponent(data.get('necessidade') || '') + '%0A';
-      msg += '*Mensagem:* ' + encodeURIComponent(data.get('mensagem') || '');
+      const en = form.dataset.lang === 'en';
+      const L = en
+        ? ['Hello! I would like to request a visit from 8P.', 'Name', 'Company', 'Job title', 'Phone', 'E-mail', 'Segment', 'Main need', 'Message']
+        : ['Olá! Gostaria de solicitar uma visita da 8P.', 'Nome', 'Empresa', 'Cargo', 'Telefone', 'E-mail', 'Segmento', 'Necessidade', 'Mensagem'];
+      const keys = ['nome', 'empresa', 'cargo', 'telefone', 'email', 'segmento', 'necessidade', 'mensagem'];
+      let msg = L[0] + '%0A';
+      keys.forEach(function (k, i) {
+        msg += '*' + L[i + 1] + ':* ' + encodeURIComponent(data.get(k) || '') + (i < keys.length - 1 ? '%0A' : '');
+      });
       const win = window.open('https://wa.me/5511994733883?text=' + msg, '_blank');
       if (!win) {
         error.classList.add('show');
@@ -184,4 +184,30 @@
   ['mouseenter', 'focusin', 'touchstart'].forEach(function (e) { track.addEventListener(e, stop, { passive: true }); });
   ['mouseleave', 'focusout'].forEach(function (e) { track.addEventListener(e, start); });
   start();
+})();
+
+// ---------- Vídeo do YouTube sob demanda (youtube-nocookie) ----------
+(function () {
+  document.querySelectorAll('.yt-lite').forEach(function (box) {
+    var btn = box.querySelector('.yt-play');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + box.getAttribute('data-yt') + '?autoplay=1&rel=0';
+      f.title = box.getAttribute('data-title') || 'YouTube';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.setAttribute('allowfullscreen', '');
+      box.innerHTML = '';
+      box.appendChild(f);
+    });
+  });
+})();
+
+// ---------- Links antigos com âncora (#sobre etc.) levam à nova página ----------
+(function () {
+  var p = location.pathname;
+  if (p !== '/' && p !== '/index.html') return;
+  var map = { '#sobre': '/sobre/', '#solucoes': null, '#time': '/marcelo-alberico/', '#clientes': '/cases/', '#cases': '/cases/', '#visita': null, '#canais': '/contato/' };
+  var dest = map[location.hash];
+  if (dest) location.replace(dest);
 })();

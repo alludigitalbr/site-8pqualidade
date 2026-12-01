@@ -1,0 +1,90 @@
+---
+layout: default
+menu_id: segmentos
+---
+{%- assign L = page.lang | default: 'pt' -%}
+{%- assign ui = site.data.ui[L] -%}
+{%- if L == 'en' -%}
+  {%- assign t_how = 'How 8P works' -%}{%- assign t_exp = 'Experience' -%}{%- assign t_prod = 'Typical products' -%}
+  {%- assign t_cta_t = 'Make your after-sales service a competitive advantage.' -%}{%- assign t_cta_b = 'Request a visit' -%}
+  {%- assign t_other = 'Other segments' -%}{%- assign t_home = 'Home' -%}{%- assign t_seg = 'Segments' -%}{%- assign seg_url = '/en/segments/' -%}
+  {%- assign t_cases = 'See all success cases' -%}{%- assign cases_url = '/en/cases/' -%}{%- assign contact_url = '/en/contact/' -%}
+{%- else -%}
+  {%- assign t_how = 'Como a 8P atua' -%}{%- assign t_exp = 'Experiência' -%}{%- assign t_prod = 'Produtos atendidos' -%}
+  {%- assign t_cta_t = 'Transforme o pós-venda em vantagem competitiva.' -%}{%- assign t_cta_b = 'Solicite uma visita' -%}
+  {%- assign t_other = 'Outros segmentos' -%}{%- assign t_home = 'Home' -%}{%- assign t_seg = 'Segmentos' -%}{%- assign seg_url = '/segmentos/' -%}
+  {%- assign t_cases = 'Ver todos os cases de sucesso' -%}{%- assign cases_url = '/cases/' -%}{%- assign contact_url = '/contato/' -%}
+{%- endif -%}
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ ui.home_url }}">{{ t_home }}</a> <span>/</span> <a href="{{ seg_url }}">{{ t_seg }}</a> <span>/</span> <span>{{ page.h1 }}</span></nav>
+    <div class="seg-hero-ico">{% include icon.html name=page.seg_icon %}</div>
+    <h1>{{ page.h1 }}</h1>
+    <p class="lead">{{ page.lead }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container seg-grid-2">
+    <div class="reveal">
+      <p>{{ page.intro }}</p>
+      <h2 class="h-sm">{{ t_how }}</h2>
+      <ul class="why-list one-col">
+        {% for item in page.how %}<li>{{ item }}</li>{% endfor %}
+      </ul>
+    </div>
+    <aside class="reveal">
+      <div class="info-card">
+        <h3>{{ t_prod }}</h3>
+        <p>{{ page.products }}</p>
+      </div>
+      <div class="info-card">
+        <h3>{{ t_exp }}</h3>
+        <p>{{ page.experience }}</p>
+        <a class="link-gold" href="{{ cases_url }}">{{ t_cases }} →</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="cta-banner reveal">
+  <div class="container">
+    <p>{{ t_cta_t }}</p>
+    <a class="btn btn-primary" href="{{ contact_url }}">{{ t_cta_b }}</a>
+    <a class="btn btn-whatsapp" href="{{ ui.wa_url }}" target="_blank" rel="noopener">{{ ui.wa_label }}</a>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="h-sm center">{{ t_other }}</h2>
+    <div class="seg-links">
+      {% for item in ui.menu %}{% if item.id == 'segmentos' %}{% for c in item.children %}{% unless c.url == page.url %}<a class="seg-link" href="{{ c.url }}">{{ c.label }}</a>{% endunless %}{% endfor %}{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "{{ page.h1 | escape }}",
+      "serviceType": "{{ page.seo_title | split: '|' | first | strip | escape }}",
+      "description": "{{ page.description | escape }}",
+      "provider": { "@id": "{{ '/#organization' | absolute_url }}" },
+      "areaServed": "BR",
+      "url": "{{ page.url | absolute_url }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "{{ t_home }}", "item": "{{ ui.home_url | absolute_url }}" },
+        { "@type": "ListItem", "position": 2, "name": "{{ t_seg }}", "item": "{{ seg_url | absolute_url }}" },
+        { "@type": "ListItem", "position": 3, "name": "{{ page.h1 | escape }}", "item": "{{ page.url | absolute_url }}" }
+      ]
+    }
+  ]
+}
+</script>

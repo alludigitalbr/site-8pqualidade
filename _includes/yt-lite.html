@@ -1,0 +1,8 @@
+{%- comment -%}Player leve: so carrega o YouTube (youtube-nocookie) quando a pessoa clica. Parametros: id, title, play.{%- endcomment -%}
+<div class="yt-lite" data-yt="{{ include.id }}" data-title="{{ include.title | escape }}">
+  <button class="yt-play" type="button" aria-label="{{ include.play }}: {{ include.title | escape }}">
+    <img src="{{ '/assets/img/video-conheca-8p.jpg' | relative_url }}" alt="" width="1280" height="720" loading="lazy">
+    <span class="yt-btn">{% include icon.html name="play" %}</span>
+  </button>
+  <noscript><a href="https://www.youtube.com/watch?v={{ include.id }}" target="_blank" rel="noopener">{{ include.title }}</a></noscript>
+</div>
