@@ -5,5 +5,5 @@ description: Ferramenta de diagnóstico estratégico utilizada para identificar 
   uma visão estruturada do ambiente interno e externo, apoiando a tomada de
   decisões, a definição de prioridades e o desenvolvimento de planos de ação
   para a melhoria contínua e o crescimento sustentável do negócio.
-file: /assets/guias/fr-4.1-01-análise-swot-rev.-04.pdf
+file: /assets/guias/fr-4.1-01-análise-swot.pdf
 ---
