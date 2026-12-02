@@ -24,6 +24,20 @@ defaults:
       layout: guia
       menu_id: noticias
 
+  # fora do sitemap: editor, landing de anúncios (noindex) e PDFs de apoio
+  - scope:
+      path: "admin"
+    values:
+      sitemap: false
+  - scope:
+      path: "landing.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/**/*.pdf"
+    values:
+      sitemap: false
+
 exclude:
   - README.md
   - node_modules
