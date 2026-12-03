@@ -99,8 +99,10 @@ p{ margin:0 0 1em; color: var(--gray); }
 .header.scrolled{ padding: 6px 0; background: var(--glass-solid); box-shadow: 0 6px 24px rgba(26,32,53,.07); }
 .header .container{ display:flex; align-items:center; justify-content:space-between; gap: 24px; }
 .brand{ display:flex; align-items:center; gap:12px; }
-.brand img{ height: 64px; width:auto; transition: height .3s ease; }
-.header.scrolled .brand img{ height: 54px; }
+.brand .logo-dark, :root[data-theme="dark"] .brand .logo-light{ display:none; }
+:root[data-theme="dark"] .brand .logo-dark{ display:block; }
+.brand img{ height: 70px; width:auto; transition: height .3s ease; }
+.header.scrolled .brand img{ height: 58px; }
 .nav{ display:flex; align-items:center; gap: 6px; }
 .nav a{
   font-size:.86rem; font-weight:500; color: var(--nav-text);
