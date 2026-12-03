@@ -211,3 +211,18 @@
   var dest = map[location.hash];
   if (dest) location.replace(dest);
 })();
+
+// ---------- Modo claro / escuro ----------
+(function () {
+  var btn = document.querySelector('.theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  function sync() { btn.setAttribute('aria-pressed', String(root.getAttribute('data-theme') === 'dark')); }
+  btn.addEventListener('click', function () {
+    var dark = root.getAttribute('data-theme') !== 'dark';
+    if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+    try { localStorage.setItem('tema', dark ? 'escuro' : 'claro'); } catch (e) {}
+    sync();
+  });
+  sync();
+})();

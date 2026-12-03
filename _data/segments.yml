@@ -1,0 +1,145 @@
+# Segmentos de atuacao (menu, home, indice e pagina do fundador). A ordem aqui e a ordem no site.
+- id: automotivo
+  icon: car
+  pt:
+    name: Automotivo e Autopeças
+    url: /segmentos/som-automotivo/
+    card: Componentes automotivos · Acessórios e eletrônica embarcada · Som automotivo
+    short: Alpine (Unicoba), H Buster, Titanium Tapetes Automotivos e Plástico Mueller.
+  en:
+    name: Automotive and Auto Parts
+    url: /en/segments/automotive-audio/
+    card: Automotive components · Accessories and in-vehicle electronics · Car audio
+    short: Alpine (Unicoba), H Buster, Titanium Automotive Mats and Plástico Mueller.
+- id: plasticos
+  icon: layers
+  pt:
+    name: Plásticos e Transformação Industrial
+    url: /segmentos/plasticos-transformacao-industrial/
+    card: Injeção de materiais termoplásticos · Moldagem e fabricação de componentes plásticos · Processos de transformação industrial
+    short: Plástico Mueller e Manoel Mory & Irmão (atual Plasvik).
+  en:
+    name: Plastics and Industrial Processing
+    url: /en/segments/plastics/
+    card: Thermoplastic injection · Molding and manufacturing of plastic components · Industrial transformation processes
+    short: Plástico Mueller and Manoel Mory & Irmão (now Plasvik).
+- id: seguranca
+  icon: video
+  pt:
+    name: Segurança Eletrônica e Monitoramento
+    url: /segmentos/seguranca-eletronica-cftv/
+    card: CFTV e videomonitoramento · Câmeras analógicas e IP · DVR e NVR
+    short: 'Tecvoz: 50 postos autorizados implantados em todo o Brasil.'
+  en:
+    name: Electronic Security and Surveillance
+    url: /en/segments/electronic-security/
+    card: CCTV and video surveillance · Analog and IP cameras · DVR and NVR
+    short: 'Tecvoz: 50 authorized service centers set up across Brazil.'
+- id: audio-video
+  icon: speaker
+  pt:
+    name: Áudio, Vídeo e Entretenimento
+    url: /segmentos/audio-profissional/
+    card: Equipamentos de áudio e vídeo · Alto-falantes e amplificadores · Aparelhos de som
+    short: Alpine e outras marcas da Unicoba; H Buster.
+  en:
+    name: Audio, Video and Entertainment
+    url: /en/segments/professional-audio/
+    card: Audio and video equipment · Loudspeakers and amplifiers · Sound systems
+    short: Alpine and other Unicoba brands; H Buster.
+- id: energia
+  icon: battery
+  pt:
+    name: Energia, Baterias e Armazenamento
+    url: /segmentos/energia-baterias/
+    card: Baterias e acumuladores de energia · Soluções de armazenamento · Baterias para aplicações eletrônicas
+    short: Baterias Naja/Unipower, na Unicoba.
+  en:
+    name: Energy, Batteries and Storage
+    url: /en/segments/energy-batteries/
+    card: Batteries and energy accumulators · Storage solutions · Batteries for electronic applications
+    short: Naja/Unipower batteries, at Unicoba.
+- id: eletronicos
+  icon: tv
+  pt:
+    name: Eletroeletrônicos e Eletrônica de Consumo
+    url: /segmentos/eletronicos/
+    card: Televisores e monitores · Conversores digitais · Equipamentos eletrônicos
+    short: H Buster, Unicoba, Tecvoz e AR70.
+  en:
+    name: Electrical and Consumer Electronics
+    url: /en/segments/electronics/
+    card: TVs and monitors · Digital converters · Electronic equipment
+    short: H Buster, Unicoba, Tecvoz and AR70.
+- id: informatica
+  icon: monitor
+  pt:
+    name: Informática e Tecnologia
+    url: /segmentos/informatica-tecnologia/
+    card: Computadores e notebooks · Periféricos · Equipamentos tecnológicos
+    short: Unicoba Eletrônicos e Informática (TP-Link/Link One).
+  en:
+    name: IT and Technology
+    url: /en/segments/it-technology/
+    card: Desktops and notebooks · Peripherals · Technology equipment
+    short: Unicoba Electronics and IT (TP-Link/Link One).
+- id: telecom
+  icon: wifi
+  pt:
+    name: Telecomunicações e Conectividade
+    url: /segmentos/telecomunicacoes-conectividade/
+    card: Roteadores · Redes e conectividade · Comunicação de dados
+    short: Roteadores TP-Link/Link One e conversores digitais, na Unicoba.
+  en:
+    name: Telecom and Connectivity
+    url: /en/segments/telecom-connectivity/
+    card: Routers · Networks and connectivity · Data communication
+    short: TP-Link/Link One routers and digital converters, at Unicoba.
+- id: iluminacao
+  icon: bulb
+  pt:
+    name: Iluminação e Tecnologia LED
+    url: /segmentos/iluminacao-led/
+    card: Lâmpadas e luminárias · Iluminação LED · Componentes de iluminação
+    short: Lâmpadas LED Led Star, na Unicoba.
+  en:
+    name: Lighting and LED Technology
+    url: /en/segments/led-lighting/
+    card: Lamps and luminaires · LED lighting · Lighting components
+    short: Led Star LED lamps, at Unicoba.
+- id: instrumentacao
+  icon: gauge
+  pt:
+    name: Instrumentação e Metrologia
+    url: /segmentos/instrumentacao-metrologia/
+    card: Instrumentos de medição · Equipamentos técnicos · Instrumentação eletrônica
+    short: Instrumentação Hakko/Hikari, na Unicoba.
+  en:
+    name: Instrumentation and Metrology
+    url: /en/segments/instrumentation-metrology/
+    card: Measuring instruments · Technical equipment · Electronic instrumentation
+    short: Hakko/Hikari instrumentation, at Unicoba.
+- id: instrumentos
+  icon: music
+  pt:
+    name: Instrumentos Musicais
+    url: /segmentos/instrumentos-musicais/
+    card: Órgãos eletrônicos · Pianos · Teclados
+    short: 'Tokai: Gerente Geral, com ISO 9001, suporte técnico e garantia.'
+  en:
+    name: Musical Instruments
+    url: /en/segments/musical-instruments/
+    card: Electronic organs · Pianos · Keyboards
+    short: 'Tokai: General Manager, with ISO 9001, technical support and warranty.'
+- id: mobilidade
+  icon: zap
+  pt:
+    name: Mobilidade Elétrica e Recarga
+    url: /segmentos/mobilidade-eletrica/
+    card: Carregadores para veículos elétricos (EV Chargers) · Estações de recarga para veículos elétricos · Soluções de carregamento e alimentação elétrica
+    short: Assistência técnica e suporte pós-vendas de equipamentos de recarga.
+  en:
+    name: Electric Mobility and Charging
+    url: /en/segments/electric-mobility/
+    card: Electric vehicle chargers (EV Chargers) · EV charging stations · Charging and power supply solutions
+    short: Technical service and after-sales support for charging equipment.

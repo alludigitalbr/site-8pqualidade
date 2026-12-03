@@ -1,0 +1,7 @@
+{%- comment -%}Escopo por segmento na pagina do fundador, puxando para cada pagina de segmento.{%- endcomment -%}
+{%- assign L = page.lang | default: 'pt' -%}
+<div class="scope-grid">
+  {%- for s in site.data.segments %}
+  <a class="scope reveal" href="{{ s[L].url }}"><span class="ib">{% include icon.html name=s.icon %}</span><h3>{{ s[L].name }}</h3><p>{{ s[L].short }}</p><span class="more">{% if L == 'en' %}View segment{% else %}Ver segmento{% endif %} →</span></a>
+  {%- endfor %}
+</div>

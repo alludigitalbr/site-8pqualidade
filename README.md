@@ -9,14 +9,15 @@ Home focada em **Assistência Técnica e Pós-Vendas**; demais conteúdos em pá
 ```
 index.html                  Home (assistência técnica)          → /
 sobre/ solucoes/ cases/ contato/                                 → páginas institucionais
-segmentos/ (+4 páginas)     Som automotivo, áudio profissional, eletrônicos, instrumentos
-marcelo-alberico/           Página do diretor (SEO de pessoa)
+segmentos/ (+12 páginas)    Um segmento por página (lista e ordem em _data/segments.yml)
+marcelo-alberico/           Trajetória do fundador: escopo de trabalho e currículo (SEO de pessoa)
 noticias/  _posts/  _guias/ Blog, artigos e guias para download (editados pelo CMS em /admin/)
 en/                         Versão em inglês de todas as páginas acima (blog continua em PT)
 landing.html                Landing de anúncios (noindex, HTML puro, não passa pelo Jekyll)
 _layouts/ _includes/        Layouts, menu, rodapé, formulário, ícones, player de vídeo
 _data/ui.yml                Menu e textos do rodapé (PT e EN)
 _data/form.yml              Textos do formulário (PT e EN)
+_data/segments.yml          Segmentos: menu, home, índice e escopo na página do fundador
 _data/clients.yml           Logos dos clientes
 assets/css/                 style.css (base), noticias.css (blog), pages.css (novas páginas)
 _legacy/index-v1.html       Home antiga (referência para rollback; não é publicada)
@@ -27,6 +28,8 @@ _legacy/index-v1.html       Home antiga (referência para rollback; não é publ
 - **Menu/rodapé:** `_data/ui.yml` (cada idioma tem a sua lista).
 - **Texto de uma página:** editar o `index.html` da pasta correspondente (PT) e o espelho em `en/`.
 - **Segmentos:** cada página tem os textos no cabeçalho (front matter) do arquivo; o layout é `_layouts/segmento.html`.
+  Para incluir ou reordenar segmentos, editar também `_data/segments.yml`.
+- **Cores:** azul-marinho, branco e laranja; as variáveis estão no topo de `assets/css/style.css` e as do modo escuro (botão no cabeçalho) no fim do arquivo.
 - **Vídeo da home:** `_includes/yt-lite.html` (ID do YouTube na chamada dentro de `index.html` e `en/index.html`).
   O YouTube só é carregado quando a pessoa clica no player.
 - **Notícias e guias:** pelo editor em `/admin/` (login pela DecapBridge).

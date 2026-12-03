@@ -37,10 +37,6 @@ defaults:
       path: "assets/**/*.pdf"
     values:
       sitemap: false
-  - scope:
-      path: "previa-v3"
-    values:
-      sitemap: false
 
 exclude:
   - README.md

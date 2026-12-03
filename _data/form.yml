@@ -11,7 +11,7 @@ pt:
   email: E-mail*
   email_ph: voce@empresa.com.br
   segment: Segmento
-  segment_ph: "Ex.: som automotivo, eletrônicos..."
+  segment_ph: "Ex.: automotivo, CFTV, telecom..."
   need: Principal necessidade*
   need_ph: Selecione...
   options:
@@ -45,7 +45,7 @@ en:
   email: E-mail*
   email_ph: you@company.com
   segment: Segment
-  segment_ph: "E.g. automotive audio, electronics..."
+  segment_ph: "E.g. automotive, CCTV, telecom..."
   need: Main need*
   need_ph: Select...
   options:
