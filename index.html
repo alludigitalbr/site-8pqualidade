@@ -5,7 +5,7 @@ menu_id: home
 permalink: /
 alt_url: /en/
 seo_title: "Gestão de Assistência Técnica e Pós-Vendas | 8P Gestão & Negócios"
-description: "Consultoria para fabricantes e importadores de eletrônicos, som automotivo e áudio profissional: estruturação de rede autorizada, gestão de RMA e garantia e redução de custos. Também certificações ISO 9001 e IATF 16949."
+description: "Consultoria em assistência técnica e pós-vendas: rede autorizada, gestão de RMA e garantia e redução de custos para eletrônicos, automotivo, telecom e outros."
 ---
 <!-- ================= HERO ================= -->
 <section class="hero hero-at">
@@ -84,14 +84,9 @@ description: "Consultoria para fabricantes e importadores de eletrônicos, som a
     <div class="section-head reveal">
       <span class="eyebrow">Segmentos de atuação</span>
       <h2 class="section-title">Segmentos de <span class="thin">atuação</span></h2>
-      <p class="section-lead">Experiência com empresas do setor eletrônico, de áudio e de instrumentos musicais.</p>
+      <p class="section-lead">Experiência em assistência técnica, pós-vendas e qualidade em 12 mercados.</p>
     </div>
-    <div class="seg-cards">
-      <a class="icard reveal" href="/segmentos/som-automotivo/"><div class="ib">{% include icon.html name="speaker" %}</div><h3>Som Automotivo</h3><p>Amplificadores, alto-falantes, subwoofers, centrais multimídia e acessórios.</p></a>
-      <a class="icard reveal" href="/segmentos/audio-profissional/"><div class="ib">{% include icon.html name="sliders" %}</div><h3>Áudio Profissional</h3><p>Mesas de som, amplificadores, caixas acústicas e sistemas de sonorização.</p></a>
-      <a class="icard reveal" href="/segmentos/eletronicos/"><div class="ib">{% include icon.html name="chip" %}</div><h3>Eletrônicos em Geral</h3><p>Equipamentos eletrônicos, eletrodomésticos, produtos de consumo e industriais.</p></a>
-      <a class="icard reveal" href="/segmentos/instrumentos-musicais/"><div class="ib">{% include icon.html name="music" %}</div><h3>Instrumentos Musicais</h3><p>Teclados, pianos digitais, órgãos eletrônicos e equipamentos musicais.</p></a>
-    </div>
+    {% include segment-cards.html %}
   </div>
 </section>
 
@@ -171,7 +166,7 @@ description: "Consultoria para fabricantes e importadores de eletrônicos, som a
 <section class="cta-banner reveal">
   <div class="container">
     <p>Sua assistência técnica pode gerar <span class="gold">mais resultados</span>.</p>
-    <p style="font-size:1.1rem; font-family:var(--sans); color:var(--gray);">Converse com nossos especialistas e descubra como a 8P pode estruturar e profissionalizar sua operação de pós-vendas.</p>
+    <p class="cta-sub">Converse com nossos especialistas e descubra como a 8P pode estruturar e profissionalizar sua operação de pós-vendas.</p>
     <a class="btn btn-primary" href="#visita">Solicite uma visita</a>
     <a class="btn btn-whatsapp" href="https://wa.me/5511994733883?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%208P%20Gest%C3%A3o%20%26%20Neg%C3%B3cios." target="_blank" rel="noopener">Falar no WhatsApp</a>
   </div>
@@ -208,7 +203,7 @@ description: "Consultoria para fabricantes e importadores de eletrônicos, som a
       "description": "Estruturação de rede autorizada, gestão de RMA e garantia, gestão de peças e componentes, padronização do atendimento técnico e redução de custos operacionais do pós-venda.",
       "provider": { "@id": "{{ '/#organization' | absolute_url }}" },
       "areaServed": "BR",
-      "audience": { "@type": "BusinessAudience", "audienceType": "Fabricantes, importadores e distribuidores de eletrônicos, som automotivo, áudio profissional e instrumentos musicais" },
+      "audience": { "@type": "BusinessAudience", "audienceType": "Fabricantes, importadores e distribuidores dos setores automotivo, plásticos, segurança eletrônica, áudio e vídeo, baterias, eletrônicos, informática, telecomunicações, iluminação, instrumentação, instrumentos musicais e mobilidade elétrica" },
       "url": "{{ '/' | absolute_url }}"
     },
     {

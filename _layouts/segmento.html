@@ -5,12 +5,12 @@ menu_id: segmentos
 {%- assign L = page.lang | default: 'pt' -%}
 {%- assign ui = site.data.ui[L] -%}
 {%- if L == 'en' -%}
-  {%- assign t_how = 'How 8P works' -%}{%- assign t_exp = 'Experience' -%}{%- assign t_prod = 'Typical products' -%}
+  {%- assign t_how = 'How 8P works' -%}{%- assign t_exp = 'Experience' -%}{%- assign t_scope = 'Scope of work' -%}{%- assign t_founder = 'See the founder\'s journey' -%}{%- assign founder_url = '/en/marcelo-alberico/#escopo' -%}
   {%- assign t_cta_t = 'Make your after-sales service a competitive advantage.' -%}{%- assign t_cta_b = 'Request a visit' -%}
   {%- assign t_other = 'Other segments' -%}{%- assign t_home = 'Home' -%}{%- assign t_seg = 'Segments' -%}{%- assign seg_url = '/en/segments/' -%}
   {%- assign t_cases = 'See all success cases' -%}{%- assign cases_url = '/en/cases/' -%}{%- assign contact_url = '/en/contact/' -%}
 {%- else -%}
-  {%- assign t_how = 'Como a 8P atua' -%}{%- assign t_exp = 'Experiência' -%}{%- assign t_prod = 'Produtos atendidos' -%}
+  {%- assign t_how = 'Como a 8P atua' -%}{%- assign t_exp = 'Experiência' -%}{%- assign t_scope = 'Escopo de trabalho' -%}{%- assign t_founder = 'Ver a trajetória do fundador' -%}{%- assign founder_url = '/marcelo-alberico/#escopo' -%}
   {%- assign t_cta_t = 'Transforme o pós-venda em vantagem competitiva.' -%}{%- assign t_cta_b = 'Solicite uma visita' -%}
   {%- assign t_other = 'Outros segmentos' -%}{%- assign t_home = 'Home' -%}{%- assign t_seg = 'Segmentos' -%}{%- assign seg_url = '/segmentos/' -%}
   {%- assign t_cases = 'Ver todos os cases de sucesso' -%}{%- assign cases_url = '/cases/' -%}{%- assign contact_url = '/contato/' -%}
@@ -28,6 +28,10 @@ menu_id: segmentos
   <div class="container seg-grid-2">
     <div class="reveal">
       <p>{{ page.intro }}</p>
+      <h2 class="h-sm">{{ t_scope }}</h2>
+      <ul class="check-list scope-list">
+        {% for item in page.topics %}<li>{{ item }}</li>{% endfor %}
+      </ul>
       <h2 class="h-sm">{{ t_how }}</h2>
       <ul class="why-list one-col">
         {% for item in page.how %}<li>{{ item }}</li>{% endfor %}
@@ -35,12 +39,9 @@ menu_id: segmentos
     </div>
     <aside class="reveal">
       <div class="info-card">
-        <h3>{{ t_prod }}</h3>
-        <p>{{ page.products }}</p>
-      </div>
-      <div class="info-card">
-        <h3>{{ t_exp }}</h3>
+        <h3>{{ page.exp_title | default: t_exp }}</h3>
         <p>{{ page.experience }}</p>
+        <p><a class="link-gold" href="{{ founder_url }}">{{ t_founder }} →</a></p>
         <a class="link-gold" href="{{ cases_url }}">{{ t_cases }} →</a>
       </div>
     </aside>
@@ -59,7 +60,7 @@ menu_id: segmentos
   <div class="container">
     <h2 class="h-sm center">{{ t_other }}</h2>
     <div class="seg-links">
-      {% for item in ui.menu %}{% if item.id == 'segmentos' %}{% for c in item.children %}{% unless c.url == page.url %}<a class="seg-link" href="{{ c.url }}">{{ c.label }}</a>{% endunless %}{% endfor %}{% endif %}{% endfor %}
+      {% for s in site.data.segments %}{% unless s.id == page.seg_id %}<a class="seg-link" href="{{ s[L].url }}">{{ s[L].name }}</a>{% endunless %}{% endfor %}
     </div>
   </div>
 </section>

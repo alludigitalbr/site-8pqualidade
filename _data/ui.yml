@@ -25,20 +25,11 @@ pt:
     - id: segmentos
       label: Segmentos
       url: /segmentos/
-      children:
-        - label: Som Automotivo
-          url: /segmentos/som-automotivo/
-        - label: Áudio Profissional
-          url: /segmentos/audio-profissional/
-        - label: Eletrônicos em Geral
-          url: /segmentos/eletronicos/
-        - label: Instrumentos Musicais
-          url: /segmentos/instrumentos-musicais/
     - id: cases
       label: Cases de Sucesso
       url: /cases/
     - id: marcelo
-      label: Marcelo Alberico
+      label: Trajetória do Fundador
       url: /marcelo-alberico/
     - id: noticias
       label: Notícias
@@ -46,28 +37,26 @@ pt:
     - id: contato
       label: Solicite uma Visita
       url: /contato/
+      cta: true
   footer:
     blurb: Gestão de assistência técnica, certificações e melhoria de processos para a indústria. Fundada em 26 de agosto de 2019.
     rights: Todos os direitos reservados.
     cols:
-      - title: Navegação
+      - title: Soluções
         links:
-          - { label: Home, url: / }
+          - { label: Assistência Técnica, url: / }
+          - { label: Certificações ISO e IATF, url: /solucoes/ }
+          - { label: Gestão Industrial e Treinamentos, url: /solucoes/ }
+          - { label: Segmentos de Atuação, url: /segmentos/ }
+      - title: Empresa
+        links:
           - { label: Sobre a 8P, url: /sobre/ }
-          - { label: Nossas Soluções, url: /solucoes/ }
           - { label: Cases de Sucesso, url: /cases/ }
-      - title: Conheça
-        links:
-          - { label: Segmentos, url: /segmentos/ }
-          - { label: Marcelo Alberico, url: /marcelo-alberico/ }
+          - { label: Trajetória do Fundador, url: /marcelo-alberico/ }
           - { label: Notícias, url: /noticias/ }
           - { label: Solicite uma Visita, url: /contato/ }
-      - title: Certificações
-        links:
-          - { label: ISO 9001, url: /solucoes/ }
-          - { label: IATF 16949, url: /solucoes/ }
-          - { label: ISO 14001 · ISO 45001, url: /solucoes/ }
-          - { label: VDA 6.3 · ISO 13485, url: /solucoes/ }
+    contact_title: Contato
+    location: São Paulo, Brasil
   news:
     eyebrow: Fique por dentro
     title_a: Últimas
@@ -104,20 +93,11 @@ en:
     - id: segmentos
       label: Segments
       url: /en/segments/
-      children:
-        - label: Automotive Audio
-          url: /en/segments/automotive-audio/
-        - label: Professional Audio
-          url: /en/segments/professional-audio/
-        - label: Consumer Electronics
-          url: /en/segments/electronics/
-        - label: Musical Instruments
-          url: /en/segments/musical-instruments/
     - id: cases
       label: Success Cases
       url: /en/cases/
     - id: marcelo
-      label: Marcelo Alberico
+      label: Founder's Journey
       url: /en/marcelo-alberico/
     - id: noticias
       label: News (PT)
@@ -125,28 +105,26 @@ en:
     - id: contato
       label: Request a Visit
       url: /en/contact/
+      cta: true
   footer:
     blurb: After-sales service management, certifications and process improvement for industry. Founded on August 26, 2019.
     rights: All rights reserved.
     cols:
-      - title: Navigation
+      - title: Solutions
         links:
-          - { label: Home, url: /en/ }
+          - { label: Technical Service, url: /en/ }
+          - { label: ISO and IATF Certification, url: /en/solutions/ }
+          - { label: Industrial Management and Training, url: /en/solutions/ }
+          - { label: Industry Segments, url: /en/segments/ }
+      - title: Company
+        links:
           - { label: About 8P, url: /en/about/ }
-          - { label: Our Solutions, url: /en/solutions/ }
           - { label: Success Cases, url: /en/cases/ }
-      - title: Discover
-        links:
-          - { label: Segments, url: /en/segments/ }
-          - { label: Marcelo Alberico, url: /en/marcelo-alberico/ }
+          - { label: "Founder's Journey", url: /en/marcelo-alberico/ }
           - { label: News (in Portuguese), url: /noticias/ }
           - { label: Request a Visit, url: /en/contact/ }
-      - title: Certifications
-        links:
-          - { label: ISO 9001, url: /en/solutions/ }
-          - { label: IATF 16949, url: /en/solutions/ }
-          - { label: ISO 14001 · ISO 45001, url: /en/solutions/ }
-          - { label: VDA 6.3 · ISO 13485, url: /en/solutions/ }
+    contact_title: Contact
+    location: São Paulo, Brazil
   news:
     eyebrow: Stay informed
     title_a: Latest

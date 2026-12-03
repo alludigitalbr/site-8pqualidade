@@ -1,0 +1,7 @@
+{%- comment -%}Grade com os segmentos de _data/segments.yml. Parametro opcional: heading ("h2" no indice).{%- endcomment -%}
+{%- assign L = page.lang | default: 'pt' -%}
+<div class="seg-cards">
+  {%- for s in site.data.segments %}
+  <a class="icard reveal" href="{{ s[L].url }}"><div class="ib">{% include icon.html name=s.icon %}</div>{% if include.heading == 'h2' %}<h2 class="icard-t">{{ s[L].name }}</h2>{% else %}<h3>{{ s[L].name }}</h3>{% endif %}<p>{{ s[L].card }}</p></a>
+  {%- endfor %}
+</div>

@@ -4,16 +4,17 @@
 <header class="header" id="topo">
   <div class="container">
     <a href="{{ ui.home_url }}" class="brand" aria-label="8P Gestão e Negócios">
-      <img src="{{ '/assets/img/logo-8p.png' | relative_url }}" alt="Logo 8P Gestão & Negócios" width="913" height="750">
+      <img src="{{ '/assets/img/logo-8p.png' | relative_url }}" alt="Logo 8P Gestão & Negócios" width="368" height="300">
     </a>
     <button class="nav-toggle" aria-label="{{ ui.open_menu }}" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="{{ ui.menu_label }}">
       {% for item in ui.menu %}
-        {% if item.children %}
+        {% if item.cta %}{% continue %}{% endif %}
+        {% if item.id == 'segmentos' %}
         <div class="nav-dd">
           <a href="{{ item.url }}" {% if page.menu_id == item.id %}class="active" aria-current="page"{% endif %}>{{ item.label }}</a>
           <div class="nav-sub">
-            {% for c in item.children %}<a href="{{ c.url }}">{{ c.label }}</a>{% endfor %}
+            {% for s in site.data.segments %}<a href="{{ s[L].url }}">{% include icon.html name=s.icon %}<span>{{ s[L].name }}</span></a>{% endfor %}
           </div>
         </div>
         {% else %}
@@ -21,6 +22,7 @@
         {% endif %}
       {% endfor %}
       <a class="nav-lang" href="{{ alt }}" hreflang="{{ ui.alt_lang }}" lang="{{ ui.alt_lang }}" title="{{ ui.lang_switch.title }}">{{ ui.lang_switch.label }}</a>
+      {% for item in ui.menu %}{% if item.cta %}<a href="{{ item.url }}" class="nav-cta{% if page.menu_id == item.id %} active{% endif %}">{{ item.label }}</a>{% endif %}{% endfor %}
     </nav>
   </div>
 </header>
