@@ -22,6 +22,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 {% assign page_desc = page.description | default: page.excerpt | default: site.description %}
 {% assign og_img = page.image | default: page.og_image | default: '/assets/img/og-8p.jpg' %}
 <meta charset="UTF-8">
+<script>try{if(localStorage.getItem('tema')==='escuro')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{{ page_title | strip_html | escape_once }}</title>
 <meta name="description" content="{{ page_desc | strip_html | strip_newlines | truncate: 160 | escape_once }}">

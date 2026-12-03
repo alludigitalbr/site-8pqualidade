@@ -29,7 +29,7 @@ _legacy/index-v1.html       Home antiga (referência para rollback; não é publ
 - **Texto de uma página:** editar o `index.html` da pasta correspondente (PT) e o espelho em `en/`.
 - **Segmentos:** cada página tem os textos no cabeçalho (front matter) do arquivo; o layout é `_layouts/segmento.html`.
   Para incluir ou reordenar segmentos, editar também `_data/segments.yml`.
-- **Cores:** azul-marinho, branco e laranja; as variáveis estão no topo de `assets/css/style.css`.
+- **Cores:** azul-marinho, branco e laranja; as variáveis estão no topo de `assets/css/style.css` e as do modo escuro (botão no cabeçalho) no fim do arquivo.
 - **Vídeo da home:** `_includes/yt-lite.html` (ID do YouTube na chamada dentro de `index.html` e `en/index.html`).
   O YouTube só é carregado quando a pessoa clica no player.
 - **Notícias e guias:** pelo editor em `/admin/` (login pela DecapBridge).
