@@ -7,5 +7,5 @@ description: >-
 
 
   Ferramenta de análise estratégica que identifica forças, fraquezas, oportunidades e ameaças da organização, auxiliando no planejamento e na melhoria contínua.
-file: /assets/guias/8p_formulario_analise_swo.pdf
+file: /assets/guias/8p_missao_visao_valores.pdf
 ---
