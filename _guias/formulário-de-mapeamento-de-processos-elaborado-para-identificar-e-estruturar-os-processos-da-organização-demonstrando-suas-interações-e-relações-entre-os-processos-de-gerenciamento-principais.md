@@ -8,5 +8,5 @@ description: >-
 
 
   Ferramenta utilizada para identificar e organizar os processos da empresa, suas atividades e interações, facilitando a definição de responsabilidades, o controle e a melhoria contínua do Sistema de Gestão da Qualidade.
-file: /assets/guias/8p_mapeamento_de_processos_atualizado.pdf
+file: /assets/guias/8p_mapeamento_de_processos_ordem_corrigida.pdf
 ---
