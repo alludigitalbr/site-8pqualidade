@@ -6,7 +6,7 @@ description: >-
   O que são Partes Interessadas?
 
 
-  São pessoas, grupos ou organizações que podem influenciar ou ser impactados pelas atividades e resultados da empresa, como clientes, colaboradores, fornecedores, sócios e órgãos reguladores. Identificar suas necessidades e expectativas permite à organização atender aos requisitos aplicáveis e melhorar continuamente seu Sistema de Gestão da Qualidade.
+  São pessoas ou organizações que influenciam ou são impactadas pelas atividades da empresa. Identificar suas necessidades e expectativas ajuda a atender aos requisitos aplicáveis e melhorar a gestão da qualidade.
 
 
   Referência: ISO 9001:2015 – Item 4.2.
