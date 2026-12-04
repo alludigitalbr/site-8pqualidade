@@ -1,7 +1,7 @@
 ---
-title: Formulário de Identificação e Análise das Partes Interessadas, elaborado
-  para identificar as necessidades, expectativas e requisitos pertinentes das
-  partes interessadas, conforme os requisitos da ISO 9001:2015, item 4.2.
+title: Formulário de Identificação e Análise das Partes Interessadas  Elaborado
+  para identificar as necessidades, expectativas e requisitos das partes
+  interessadas, conforme a ISO 9001:2015, item 4.2.
 description: >-
   O que são Partes Interessadas?
 
