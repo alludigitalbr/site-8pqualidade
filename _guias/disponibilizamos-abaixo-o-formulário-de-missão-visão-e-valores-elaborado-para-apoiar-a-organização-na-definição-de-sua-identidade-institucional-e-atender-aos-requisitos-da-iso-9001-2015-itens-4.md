@@ -7,5 +7,5 @@ description: A definição da Missão, Visão e Valores é fundamental para
   princípios que orientam as decisões, o comportamento das equipes e o
   relacionamento com clientes e parceiros, contribuindo para uma gestão alinhada
   e para a melhoria contínua do negócio.
-file: /assets/guias/8p_fr-4.1-02_formulario_missao_visao_valores.html
+file: /assets/guias/8p_missao_visao_valores.pdf
 ---
