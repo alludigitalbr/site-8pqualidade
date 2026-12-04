@@ -1,5 +1,5 @@
 ---
-title: MODELO DE POLÍTICA DA QUALIDADE
+title: POLÍTICA DA QUALIDADE
 description: "Define as diretrizes e os compromissos da organização com a
   qualidade, satisfação dos clientes e melhoria contínua, conforme a ABNT NBR
   ISO 9001:2015, item 5.2.Observação: Material cedido pela 8P Gestão & Negócios,
