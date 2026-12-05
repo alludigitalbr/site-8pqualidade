@@ -3,7 +3,9 @@ title: TREINAMENTO DE ATENDIMENTO AO CLIENTE
 date: 2026-12-05T14:50:00.000-03:00
 category: Treinamentos
 featured: false
-excerpt: EVOLUA NA SUA CARREIRA!  👉 GARANTA SUA VAGA AGORA!
+excerpt: |-
+  EVOLUA NA SUA CARREIRA!  
+  👉 GARANTA SUA VAGA AGORA!
 image: /assets/img/noticias/treinamento-de-atendimento-ao-cliente.png
 ---
 
