@@ -6,6 +6,7 @@ category: Treinamentos
 featured: false
 excerpt: Conheça as novas exigências para o Serviço de Atendimento ao Consumidor
   (SAC) e saiba como preparar sua empresa.
+image: /assets/img/noticias/novas-regras-para-atendimento-ao-consumidor.png
 ---
 # Novas regras para o atendimento ao consumidor: Sua empresa está preparada para o Decreto nº 13.135/2026?
 
