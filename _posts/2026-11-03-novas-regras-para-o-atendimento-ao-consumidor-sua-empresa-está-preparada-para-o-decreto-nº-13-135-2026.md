@@ -3,7 +3,7 @@ title: "Novas regras para o atendimento ao consumidor: Sua empresa está
   preparada para o Decreto nº 13.135/2026?"
 date: 2026-11-03T13:28:00.000-03:00
 category: Treinamentos
-featured: true
+featured: false
 excerpt: Conheça as novas exigências para o Serviço de Atendimento ao Consumidor
   (SAC) e saiba como preparar sua empresa.
 ---
