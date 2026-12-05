@@ -2,7 +2,7 @@
 title: 'Pilares de uma organização: O Sexto "P"'
 date: 2026-11-03T13:22:00.000-03:00
 category: ISO 9001
-featured: true
+featured: false
 excerpt: >
   Conheça o sexto "P" de uma organização
 
