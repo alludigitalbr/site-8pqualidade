@@ -1,7 +1,7 @@
 ---
 title: 📋 ISO 9001:2026 – NOVA REVISÃO PROMETE MUDANÇAS IMPORTANTES PARA A
   GESTÃO DA QUALIDADE.
-date: 2026-12-01T12:43:00.000-03:00
+date: 2026-12-05T12:59:00.000-03:00
 category: ISO 9001
 featured: false
 excerpt: >+
@@ -10,7 +10,7 @@ excerpt: >+
   contribuindo para uma gestão da qualidade mais eficiente, competitiva e
   orientada à melhoria contínua.
 
-image: ""
+image: /assets/img/noticias/infográfico-iso-9001_2026-em-destaque.png
 ---
 A revisão da norma ISO 9001:2026 representa uma importante evolução para os Sistemas de Gestão da Qualidade, buscando acompanhar as transformações do mercado, os avanços tecnológicos e as novas exigências das organizações.
 
