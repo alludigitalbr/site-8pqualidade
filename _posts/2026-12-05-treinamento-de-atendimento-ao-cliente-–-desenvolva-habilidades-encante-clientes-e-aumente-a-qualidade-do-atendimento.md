@@ -8,6 +8,6 @@ image: /assets/img/noticias/treinamento-de-atendimento-ao-cliente.png
 ---
 
 
-GARANTA SUA VAGA AGORA 👉 <https://go.hotmart.com/B108811339P>
+ <https://go.hotmart.com/B108811339P>.   **⬅ CLIQUE AQUI PARA SE INSCREVER!**
 
 O treinamento de Atendimento ao Cliente aborda técnicas para oferecer um atendimento de excelência, com foco em comunicação, empatia, postura profissional e solução de problemas.
