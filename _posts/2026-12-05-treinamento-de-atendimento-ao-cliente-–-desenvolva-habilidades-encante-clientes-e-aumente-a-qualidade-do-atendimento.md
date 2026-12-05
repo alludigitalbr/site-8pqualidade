@@ -1,5 +1,6 @@
 ---
-title: TREINAMENTO DE ATENDIMENTO AO CLIENTE
+title: TREINAMENTO DE ATENDIMENTO AO CLIENTE - SAIBA MAIS👉
+  https://go.hotmart.com/B108811339P
 date: 2026-12-05T14:50:00.000-03:00
 category: Treinamentos
 featured: false
