@@ -4,18 +4,12 @@ title: SUA EMPRESA ESTÁ PREPARADA PARA A ISO 9001:2026? CAPACITE SUA EQUIPE E
 date: 2026-12-05T13:30:00.000-03:00
 category: Treinamentos
 featured: false
-excerpt: |-
+excerpt: |+
   QUER SE PREPARAR PARA A ISO 9001:2026?
-
-  Invista na sua capacitação e esteja preparado para as mudanças da norma.
-
-  Conheça a 8P Gestão & Negócios e nossos serviços de capacitação e consultoria.
 
   ACESSE E SAIBA MAIS:
   https://8pqualidade.com.br
 
-  8P GESTÃO & NEGÓCIOS
-  Marcelo Alberico
 image: /assets/img/noticias/banner-de-treinamento-iso-9001_2026.png
 ---
 **CONTEÚDO PROGRAMÁTICO – CURSO ISO 9001:2026**
