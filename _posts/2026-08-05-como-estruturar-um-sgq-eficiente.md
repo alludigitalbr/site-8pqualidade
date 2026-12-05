@@ -3,7 +3,7 @@ title: "ISO 9001:2026: a certificação caminha para uma avaliação cada vez ma
   voltada à prática e aos resultados"
 date: 2026-08-28T09:45:00.000-03:00
 category: ISO 9001
-featured: true
+featured: false
 excerpt: Um Sistema de Gestão da Qualidade só entrega resultado quando sai do
   papel. Veja os passos práticos para estruturar o seu.
 image: /assets/img/noticias/chatgpt-image-28-de-ago.-de-2026-10_44_41.png
