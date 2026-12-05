@@ -6,7 +6,7 @@ category: ISO 9001
 featured: false
 excerpt: Um Sistema de Gestão da Qualidade só entrega resultado quando sai do
   papel. Veja os passos práticos para estruturar o seu.
-image: /assets/img/noticias/infográfico-iso-9001_2026-–-revisão-da-norma.png
+image: /assets/img/noticias/revisão-iso-9001_2026-em-destaque.png
 ---
 A nova versão da ISO 9001:2026, com previsão de lançamento para setembro de 2026, reforça uma importante evolução na forma como as empresas deverão enxergar e demonstrar a eficácia do seu Sistema de Gestão da Qualidade. 
 
