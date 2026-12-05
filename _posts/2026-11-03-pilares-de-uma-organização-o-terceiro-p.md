@@ -2,7 +2,7 @@
 title: 'Pilares de uma organização: O Terceiro "P"'
 date: 2026-11-03T12:53:00.000-03:00
 category: ISO 9001
-featured: true
+featured: false
 excerpt: >
   Conheça o terceiro "P" de uma organização
 
