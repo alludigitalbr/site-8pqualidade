@@ -7,7 +7,7 @@ featured: false
 excerpt: >-
   
   A revisão da ISO 9001:2026 busca atualizar os requisitos do Sistema de Gestão da Qualidade, acompanhando as mudanças do mercado e as novas necessidades das organizações. A atualização reforça a importância da gestão de riscos, liderança, foco no cliente e melhoria contínua, preparando as empresas para os desafios futuros.
-image: infográfico-iso-9001_2026-em-destaque.png
+image: ""
 ---
 # REVISÃO DA NORMA ISO 9001:2026 – PRINCIPAIS MUDANÇAS E IMPACTOS PARA A GESTÃO DA QUALIDADE
 
