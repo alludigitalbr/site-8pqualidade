@@ -3,7 +3,7 @@ title: 🚘 IATF 16949:2027 – NOVA REVISÃO PROMETE MUDANÇAS IMPORTANTES PARA
   INDÚSTRIA AUTOMOTIVA
 date: 2026-12-04T22:10:00.000-03:00
 category: IATF 16949
-featured: true
+featured: false
 excerpt: "A norma IATF 16949 passará por uma revisão, com previsão de publicação
   da nova edição em meados de 2027. A atualização deverá trazer mudanças
   importantes para a indústria automotiva, com foco na simplificação dos
