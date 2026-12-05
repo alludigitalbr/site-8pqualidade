@@ -2,7 +2,7 @@
 title: 'Pilares de uma organização: O Sétimo "P"'
 date: 2026-11-03T13:24:00.000-03:00
 category: ISO 9001
-featured: true
+featured: false
 excerpt: >
   Conheça o sétimo "P" de uma organização
 
