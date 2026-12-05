@@ -2,7 +2,7 @@
 title: 'Pilares de uma organização: O Segundo "P"'
 date: 2026-10-19T07:53:00.000-03:00
 category: ISO 9001
-featured: true
+featured: false
 excerpt: Conheça o segundo "P" de uma organização
 ---
 Um Sistema de Gestão da Qualidade eficiente depende de processos bem definidos, integrados e monitorados. Entenda como estruturar as atividades da sua empresa para fortalecer a qualidade e impulsionar a melhoria contínua.
