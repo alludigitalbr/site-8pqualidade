@@ -3,9 +3,15 @@ title: ISO 9001:2026 | Guia Prático de Preparação e Adequação
 date: 2026-12-05T13:30:00.000-03:00
 category: Treinamentos
 featured: false
-excerpt: CLIQUE AQUI 👉https://go.hotmart.com/I108821044J
+excerpt: 👉 CLIQUE AQUI PARA ACESSAR O TREINAMENTO E GARANTIR SUA VAGA!
 image: /assets/img/noticias/banner-de-treinamento-iso-9001_2026.png
 ---
+
+
+
+
+**CLIQUE AQUI 👉** <https://go.hotmart.com/I108821044J>
+
 **CONTEÚDO PROGRAMÁTICO – CURSO ISO 9001:2026**
 
 O curso apresenta uma visão atualizada da revisão da norma ISO 9001:2026, abordando os principais requisitos, conceitos e mudanças previstas para os Sistemas de Gestão da Qualidade.
