@@ -1,15 +1,9 @@
 ---
-title: SUA EMPRESA ESTÁ PREPARADA PARA A ISO 9001:2026? CAPACITE SUA EQUIPE E
-  ANTECIPE-SE ÀS MUDANÇAS!
+title: ISO 9001:2026 | Guia Prático de Preparação e Adequação
 date: 2026-12-05T13:30:00.000-03:00
 category: Treinamentos
 featured: false
-excerpt: |+
-  QUER SE PREPARAR PARA A ISO 9001:2026?
-
-  ACESSE E SAIBA MAIS:
-  https://8pqualidade.com.br
-
+excerpt: CLIQUE AQUI 👉https://go.hotmart.com/I108821044J
 image: /assets/img/noticias/banner-de-treinamento-iso-9001_2026.png
 ---
 **CONTEÚDO PROGRAMÁTICO – CURSO ISO 9001:2026**
