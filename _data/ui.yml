@@ -32,7 +32,7 @@ pt:
       label: Trajetória do Fundador
       url: /marcelo-alberico/
     - id: noticias
-      label: Notícias
+      label: Treinamentos e Notícias
       url: /noticias/
     - id: contato
       label: Solicite uma Visita
@@ -53,7 +53,7 @@ pt:
           - { label: Sobre a 8P, url: /sobre/ }
           - { label: Cases de Sucesso, url: /cases/ }
           - { label: Trajetória do Fundador, url: /marcelo-alberico/ }
-          - { label: Notícias, url: /noticias/ }
+          - { label: Treinamentos e Notícias, url: /noticias/ }
           - { label: Solicite uma Visita, url: /contato/ }
     contact_title: Contato
     location: São Paulo, Brasil
