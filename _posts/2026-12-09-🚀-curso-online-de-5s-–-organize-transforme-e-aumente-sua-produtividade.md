@@ -4,13 +4,13 @@ date: 2026-12-09T20:46:00.000-03:00
 category: Treinamentos
 featured: false
 excerpt: 🔥 APENAS R$ 9,99! CLIQUE AQUI E GARANTA SUA VAGA!
-image: /assets/img/noticias/curso-online-5s_-organização-e-produtividade.png
+image: /assets/img/noticias/banner-do-curso-online-de-5s.png
 ---
 🛒 **COMPRE AGORA SEU CURSO DE 5S POR APENAS R$ 9,99!**
 
 👉 <https://go.hotmart.com/C108836109Y>
 
-# 🚀 CURSO ONLINE DE 5S – ORGANIZE, TRANSFORME E AUMENTE SUA PRODUTIVIDADE!
+# 🚀 CURSO ONLINE DE 5S
 
 Quer melhorar a organização, a limpeza e a eficiência no seu ambiente de trabalho?
 
