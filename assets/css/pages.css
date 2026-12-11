@@ -220,3 +220,23 @@ a.icard{ display:block; }
 .scope-list{ margin-bottom:8px; }
 .case-title{ font-size:1.4rem; margin-bottom:12px; }
 .step-title{ font-size:1rem; margin:0 0 4px; }
+
+/* ---------- Logo do cabeçalho: nunca encolhe quando o menu cresce ---------- */
+.brand{ flex:0 0 auto; }
+.brand img{ max-width:none; height:78px; }
+.header.scrolled .brand img{ height:64px; }
+@media (min-width: 1261px){
+  .header .container{ max-width:1400px; gap:16px; }
+  .nav a{ padding:9px 8px; font-size:.84rem; }
+  .nav .nav-cta{ padding:11px 14px; }
+}
+@media (min-width: 1261px) and (max-width: 1339px){
+  .header .container{ gap:10px; padding:0 18px; }
+  .nav a{ padding:9px 6px; font-size:.79rem; }
+  .nav .nav-cta{ padding:10px 10px; }
+  .brand img{ height:68px; }
+}
+@media (max-width: 1260px){
+  .brand img{ height:66px; }
+  .header.scrolled .brand img{ height:58px; }
+}
