@@ -1,5 +1,5 @@
 ---
-title: Treinamento de Atendimento ao Cliente
+title: TREINAMENTO - Atendimento ao Cliente
 date: 2026-12-05T14:50:00.000-03:00
 category: Treinamentos
 featured: false
