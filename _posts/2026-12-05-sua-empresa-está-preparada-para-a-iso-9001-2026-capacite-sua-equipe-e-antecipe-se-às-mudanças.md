@@ -10,7 +10,7 @@ image: /assets/img/noticias/banner-de-treinamento-iso-9001_2026.png
 
 
 
-**CLIQUE AQUI 👉** Em elaboração 
+**CLIQUE AQUI 👉** https://go.hotmart.com/I108821044J
 
 **CONTEÚDO PROGRAMÁTICO – CURSO ISO 9001:2026**
 
