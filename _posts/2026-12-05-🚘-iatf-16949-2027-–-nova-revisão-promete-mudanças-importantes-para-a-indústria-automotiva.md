@@ -4,12 +4,7 @@ title: TREINAMENTO - IATF 16949:2027 – nova revisão traz perspectivas de
 date: 2026-12-04T22:10:00.000-03:00
 category: IATF 16949
 featured: false
-excerpt: "A norma IATF 16949 passará por uma revisão, com previsão de publicação
-  da nova edição em meados de 2027. A atualização deverá trazer mudanças
-  importantes para a indústria automotiva, com foco na simplificação dos
-  requisitos, qualidade de software, gestão de fornecedores, lançamentos de
-  produtos e requisitos específicos dos clientes. As empresas devem acompanhar
-  as novidades e começar a se preparar para as futuras adequações. "
+excerpt: 👉 CLIQUE AQUI PARA ACESSAR O TREINAMENTO E GARANTIR SUA VAGA!
 image: /assets/img/noticias/banner_8p_iatf_1200x675.png
 ---
 A revisão da norma IATF 16949, com publicação prevista para 2027, está em andamento e tem como objetivo tornar os requisitos mais claros, eficientes e alinhados às necessidades atuais da indústria automotiva. 
