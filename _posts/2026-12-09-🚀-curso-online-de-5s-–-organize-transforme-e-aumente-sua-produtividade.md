@@ -1,5 +1,5 @@
 ---
-title: 🚀 CURSO ONLINE DE 5S
+title: "TREINAMENTO - CURSO ONLINE DE 5S (COM CERTIFICADO) "
 date: 2026-12-09T20:46:00.000-03:00
 category: Treinamentos
 featured: false
