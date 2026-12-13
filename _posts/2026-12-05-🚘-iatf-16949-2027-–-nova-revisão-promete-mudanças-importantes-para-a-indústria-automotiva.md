@@ -1,6 +1,6 @@
 ---
-title: IATF 16949:2027 – nova revisão traz perspectivas de mudanças estratégicas
-  para a indústria automotiva
+title: TREINAMENTO - IATF 16949:2027 – nova revisão traz perspectivas de
+  mudanças estratégicas para a indústria automotiva
 date: 2026-12-04T22:10:00.000-03:00
 category: IATF 16949
 featured: false
