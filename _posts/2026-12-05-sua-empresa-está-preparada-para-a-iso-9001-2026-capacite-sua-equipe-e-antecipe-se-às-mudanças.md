@@ -1,5 +1,5 @@
 ---
-title: ISO 9001:2026 | Guia Prático de Preparação e Adequação
+title: TREINAMENTO - ISO 9001:2026 | Adequação
 date: 2026-12-05T13:30:00.000-03:00
 category: Treinamentos
 featured: false
