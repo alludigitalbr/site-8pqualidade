@@ -2,7 +2,7 @@
 title: TREINAMENTO - IATF 16949:2027 – Nova revisão traz perspectivas de
   mudanças estratégicas para a indústria automotiva
 date: 2026-12-04T22:10:00.000-03:00
-category: IATF 16949
+category: Treinamentos
 featured: false
 excerpt: 👉 CLIQUE AQUI PARA ACESSAR O TREINAMENTO E GARANTIR SUA VAGA!
 image: /assets/img/noticias/banner_8p_iatf_1200x675.png
