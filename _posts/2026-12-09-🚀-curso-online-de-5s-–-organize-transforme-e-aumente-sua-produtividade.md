@@ -7,7 +7,7 @@ featured: false
 excerpt: 🔥 APENAS R$ 9,99! 👉 CLIQUE AQUI E GARANTA SUA VAGA!
 image: /assets/img/noticias/banner-do-curso-online-de-5s.png
 ---
-![](/assets/img/noticias/0-introducao-.jpg)
+![]()
 
 🛒 **COMPRE AGORA SEU CURSO DE 5S POR APENAS R$ 9,99!**
 
