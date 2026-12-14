@@ -12,7 +12,7 @@
         <div class="footer-col">
           <h5>{{ col.title }}</h5>
           <ul>
-            {% for l in col.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}
+            {% for l in col.links %}<li><a href="{{ l.url }}"{% if l.external %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a></li>{% endfor %}
           </ul>
         </div>
         {% endfor %}

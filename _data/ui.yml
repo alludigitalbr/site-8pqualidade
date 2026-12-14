@@ -31,8 +31,12 @@ pt:
     - id: marcelo
       label: Trajetória do Fundador
       url: /marcelo-alberico/
+    - id: treinamentos
+      label: Treinamentos
+      url: https://contato1796661175.hotmart.host/8ptreinamentos
+      external: true
     - id: noticias
-      label: Treinamentos e Notícias
+      label: Notícias
       url: /noticias/
     - id: contato
       label: Solicite uma Visita
@@ -53,7 +57,8 @@ pt:
           - { label: Sobre a 8P, url: /sobre/ }
           - { label: Cases de Sucesso, url: /cases/ }
           - { label: Trajetória do Fundador, url: /marcelo-alberico/ }
-          - { label: Treinamentos e Notícias, url: /noticias/ }
+          - { label: Treinamentos, url: "https://contato1796661175.hotmart.host/8ptreinamentos", external: true }
+          - { label: Notícias, url: /noticias/ }
           - { label: Solicite uma Visita, url: /contato/ }
     contact_title: Contato
     location: São Paulo, Brasil
@@ -99,6 +104,10 @@ en:
     - id: marcelo
       label: Founder's Journey
       url: /en/marcelo-alberico/
+    - id: treinamentos
+      label: Training (PT)
+      url: https://contato1796661175.hotmart.host/8ptreinamentos
+      external: true
     - id: noticias
       label: News (PT)
       url: /noticias/
@@ -121,6 +130,7 @@ en:
           - { label: About 8P, url: /en/about/ }
           - { label: Success Cases, url: /en/cases/ }
           - { label: "Founder's Journey", url: /en/marcelo-alberico/ }
+          - { label: Training (in Portuguese), url: "https://contato1796661175.hotmart.host/8ptreinamentos", external: true }
           - { label: News (in Portuguese), url: /noticias/ }
           - { label: Request a Visit, url: /en/contact/ }
     contact_title: Contact
