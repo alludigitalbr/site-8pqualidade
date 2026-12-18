@@ -11,7 +11,7 @@ image: /assets/img/noticias/banner-do-curso-online-de-5s.png
 
 🛒 **COMPRE AGORA SEU CURSO DE 5S POR APENAS R$ 9,99!**
 
-👉 <https://go.hotmart.com/C108836109Y>
+👉 <https://go.hotmart.com/C108836109Y?dp=1>
 
 # 🚀 CURSO ONLINE DE 5S
 
