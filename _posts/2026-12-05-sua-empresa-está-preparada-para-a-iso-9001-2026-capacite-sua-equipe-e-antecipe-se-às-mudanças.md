@@ -1,5 +1,5 @@
 ---
-title: TREINAMENTO - ISO 9001:2026 | Adequação
+title: "TREINAMENTO -  AUDITOR DA ISO 9001:2026 "
 date: 2026-12-05T13:30:00.000-03:00
 category: Treinamentos
 featured: false
